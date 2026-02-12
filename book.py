@@ -55,8 +55,7 @@ def update_book(book_id):
 def delete_book(book_id):
     global books
     books = [b for b in books if b["id"] != book_id]
-    return jsonify({"message": "Book deleted successfully"})
-       
+    return jsonify({"message": "Book deleted successfully"}) 
+      
 if __name__ == '__main__':
     app.run(host="0.0.0.0", port=5000, debug=True)
-
